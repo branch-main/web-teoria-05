@@ -1,0 +1,21 @@
+{
+  "name": "web-teoria-05",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "bun app.js",
+    "dev": "bun --watch app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "hbs": "^4.2.1",
+    "pug": "^3.0.4"
+  }
+}
